@@ -1,5 +1,9 @@
 # reduce-mp4-size
 
+![Project preview](docs/project-preview.webp)
+
+Actual CPU-only encoding result using a silent test-pattern video.
+
 Reduce an MP4 to a target file size with FFmpeg. Lower video bitrate first; reduce resolution only below the chosen bitrate ratio. GPU encoders (NVENC, QSV, AMF) are preferred when available; otherwise use CPU. Audio is copied by default.
 
 ## Usage
